@@ -12,7 +12,7 @@ morning_turn_on_tv:
 
     - alias: Give the TV, soundbar, and streamer time to wake up and synchronize
       delay:
-        seconds: 10
+        seconds: 20
 
     - alias: Launch Nuvio
       action: remote.turn_on
