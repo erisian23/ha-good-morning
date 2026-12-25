@@ -2,7 +2,6 @@ good_morning_tts_target:
   name: Good Morning TTS Target
   icon: mdi:emoticon-cool
   options:
-    - media_player.bedroom_echo_dot_max_left
-    - media_player.bedroom_echo_dot
-    - media_player.desk_echo_pop
+    - media_player.bedroom_echo_dot_max_left_2
+    - media_player.bedroom_echo_dot_max_right_2
     - last_called
